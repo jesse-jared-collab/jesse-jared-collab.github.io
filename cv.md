@@ -166,9 +166,13 @@ Dustin Crummett and Philip Swenson, “Gun Control, the Right to Self-Defense, a
 
 ## Service
 
-**Reviewing** – I have reviewed papers for the _Australasian Journal of Philosophy_; _Economics and Philosophy_; the _European Journal of Political Theory_; _The Journal of Ethics_; the _Journal of Ethics and Social Philosophy_; the _Journal of Social Philosophy_; the _Journal of Value Inquiry_; _Law, Ethics and Philosophy_; _Philosophical Studies_; _Politics, Philosophy & Economics_; _Public Affairs Quarterly_; and _Res Publica_.
+**Reviewing** – I have reviewed papers for the _Australasian Journal of Philosophy_; _Economics and Philosophy_; _Ergo_; the _European Journal of Political Theory_; _The Journal of Ethics_; the _Journal of Ethics and Social Philosophy_; the _Journal of Social Philosophy_; the _Journal of Value Inquiry_; _Law, Ethics and Philosophy_; _Philosophical Studies_; _Politics, Philosophy & Economics_; _Public Affairs Quarterly_; and _Res Publica_.
 
 **Master of Philosophy, Politics and Economics Programme** (2024-present) I serve as the Director of the MPPE programme at Te Herenga Waka—Victoria University of Wellington.
+
+**Ask a Philosopher Booth** (2026) – I helped organize and staff a two-day "ask a philosopher" activation at the Cuba Dupa street festival.
+
+**Philosophy Movie Nights** (2026) – I helped organize a series of screenings and discussions of movies with philosophical themes.
 
 **Subjects, Qualifications, and Courses Project** (2024-present) - I represented the philosophy programme as part of a project to update the subjects, qualifications, and courses pages on the THW-VUW website.
 
