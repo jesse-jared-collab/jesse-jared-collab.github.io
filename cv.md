@@ -125,7 +125,7 @@ S. R. - "Enough is Enough: A Moral Argument for Socialism" (2024)
 
 "A Moral Disregard Theory of Rights Forfeiture," presented at the Australasian Workshop in Moral Philosophy, 2026; the VUW Philosophy Colloquium, 2026; and the Rights, Reciprocity, and Mental Health workshop (University of Tokyo), 2026.
 
-"Anarchism and Utilitarianism," presented at the VUW Philosophy Colloquium, 2025.
+"Anarchism and Utilitarianism," presented at the VUW Philosophy Colloquium, 2025 and the Philosophy, Politics, & Economics Society Annual Meeting, 2026.
 
 "Guardian Voluntarism," presented at the VUW Philosophy Colloquium, 2025.
 
