@@ -19,9 +19,9 @@ layout: page
 
 ## Interviews and Talks
 
-[The Curious Task](https://podcasts.apple.com/us/podcast/what-is-social-anarchism-jesse-spafford/id1474563073?i=1000807928297){:target="_blank"} - "What is Social Anarchism? - Jesse Spafford."
+[The Curious Task](https://podcasts.apple.com/us/podcast/what-is-social-anarchism-jesse-spafford/id1474563073?i=1000807928297){:target="_blank"} - "What is Social Anarchism? - Jesse Spafford." (podcast interview)
 
-[Luke Jensen](https://www.youtube.com/watch?v=V_94Lm_Fv0M){:target="_blank"} interviews me about my book.
+[Luke Jensen](https://www.youtube.com/watch?v=V_94Lm_Fv0M){:target="_blank"} interviews me about my book. (YouTube Channel interview)
 
 [Discourse](https://www.youtube.com/watch?v=2Yl0k6CvbiQ){:target="_blank"} - "What Rights do We Have Over Resources? - Michael Huemer vs. Jesse Spafford." (YouTube debate)
 
